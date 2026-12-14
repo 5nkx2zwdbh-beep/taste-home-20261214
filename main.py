@@ -30,6 +30,11 @@ def validate(line):
         raise ValueError(f"anchors missing: {missing}")
     if "grate" not in lowered:
         raise ValueError("the one trick lost its verb")
+    # Frozen butter grated, never melted: melted butter makes
+    # cake, grated frozen butter makes shattering layers.
+    assert "frozen" in lowered and "flour" in lowered
+    assert "grandma" in lowered, "home needs a person in it"
+    assert line.startswith("Golden"), "mouth-watering first"
     return line
 
 
